@@ -1,0 +1,6 @@
+credentials.env
+chrome-linux64/
+recruiters.csv
+resume.pdf
+__pycache__/
+*.pyc
